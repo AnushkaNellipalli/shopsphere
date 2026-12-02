@@ -72,4 +72,4 @@ VITE_API_URL=http://127.0.0.1:8000
 **Anushka Nellipalli**
 B.Tech ECE, JNTUA College of Engineering, Kalikiri
 GitHub: [AnushkaNellipalli](https://github.com/AnushkaNellipalli)
-# ecommerce
+#  ecommerce
